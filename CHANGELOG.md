@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [1.3.4](https://github.com/schubergphilis-ep/terraform-aws-mcaf-saas-audit-logs/compare/v1.3.3...v1.3.4) (2026-12-15)
+
+
+### 🐛 Fixes
+
+* keep source settings known when api_token is unknown at plan time ([#21](https://github.com/schubergphilis-ep/terraform-aws-mcaf-saas-audit-logs/issues/21)) ([791dd04](https://github.com/schubergphilis-ep/terraform-aws-mcaf-saas-audit-logs/commit/791dd04150f42ba29d9627b30eb93ca59078d872))
+
 ## [1.3.3](https://github.com/schubergphilis-ep/terraform-aws-mcaf-saas-audit-logs/compare/v1.3.2...v1.3.3) (2026-12-09)
 
 

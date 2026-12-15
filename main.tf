@@ -84,8 +84,12 @@ locals {
     }
   }
 
+  # api_token is skipped by the null check: a token created in the same run is unknown at plan time, and an unknown
+  # filter condition makes the whole source unknown, forcing replacement of every resource named after it.
   sources_no_null = {
-    for source, config in var.sources : source => { for name, value in config : name => value if value != null }
+    for source, config in var.sources : source => {
+      for name, value in config : name => value if name == "api_token" ? true : value != null
+    }
   }
 
   sources = {
